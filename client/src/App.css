@@ -1,0 +1,284 @@
+/* 🌈 Global styles */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #b6a55b, #8ba4b0);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🧾 Form Container */
+.form-container {
+  background: #ffffff;
+  padding: 50px 45px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  width: 400px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ✨ Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📝 Headings */
+.form-container h1 {
+  color: #333;
+  margin-bottom: 35px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* 🧩 Input Fields */
+.form-container input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 25px; /* Increased gap between inputs */
+  border: 1.5px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 17px; /* Larger text */
+  transition: all 0.3s ease;
+}
+
+.form-container input:focus {
+  border-color: #798aa6;
+  box-shadow: 0 0 8px rgba(37, 117, 252, 0.4);
+}
+
+/* 🚀 Buttons */
+.form-container button {
+  background: linear-gradient(135deg, #815da7, #8798b6);
+  color: white;
+  font-weight: 600;
+  padding: 14px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.form-container button:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: translateY(-2px);
+}
+
+/* 🔗 Link text */
+.form-container p {
+  margin-top: 25px;
+  color: #444;
+  font-size: 15px;
+}
+
+.form-container a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.form-container a:hover {
+  text-decoration: underline;
+}
+.task-list-container {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 85%;
+  max-width: 850px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+/* 🧾 List Layout */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* 🗂️ Each Task Card */
+.task-list li {
+  background: #f7f9fc;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #e0e6ed;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.task-list li:hover {
+  background: #eef3fb;
+  transform: translateY(-2px);
+}
+
+/* 📝 Task Text */
+.task-list h4 {
+  margin: 0 0 10px 0;
+  color: #1e293b;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.task-list p {
+  margin: 0 0 15px 0;
+  color: #475569;
+  font-size: 15px;
+}
+
+/* ✏️ Edit Mode Inputs */
+.task-list input,
+.task-list textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.task-list input:focus,
+.task-list textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+
+/* 🎨 Buttons */
+.task-list button {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+
+.task-list button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* 🔴 Delete Button */
+.task-list button:nth-child(4),
+.task-list button:last-child {
+  background: #ef4444;
+}
+
+.task-list button:nth-child(4):hover,
+.task-list button:last-child:hover {
+  background: #dc2626;
+}
+
+/* 🟢 Save Button */
+.task-list button:first-child {
+  background: #22c55e;
+}
+
+.task-list button:first-child:hover {
+  background: #16a34a;
+}
+
+/* 🟣 Cancel Button */
+.task-list button:nth-child(2) {
+  background: #94a3b8;
+}
+
+.task-list button:nth-child(2):hover {
+  background: #64748b;
+}
+.task-form input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+.task-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 30px auto;
+  padding: 25px 30px;
+  background: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+}
+
+/* ✏️ Input Styling */
+.task-form input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.task-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* 🖱️ Button Styling */
+.task-form button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.task-form button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.task-form button:active {
+  transform: scale(0.98);
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 600px) {
+  .task-form {
+    width: 90%;
+    padding: 20px;
+  }
+  .task-form input {
+    font-size: 14px;
+  }
+  .task-form button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
